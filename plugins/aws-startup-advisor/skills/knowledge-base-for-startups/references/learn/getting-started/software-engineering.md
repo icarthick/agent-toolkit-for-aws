@@ -31,10 +31,10 @@ Ready to turn your engineering dreams into reality? Let's dive into the world of
 
 ## Related learning paths
 
-### [Week 6: Choosing the right database](/startups/learn/choosing-the-right-database)
+### [Week 6: Choosing the right database](https://aws.amazon.com/startups/learn/choosing-the-right-database)
 
 Choosing the right database is like picking the perfect car – it's a journey that requires careful consideration. In this session, we'll navigate the complexities of modern databases, exploring how they've evolved and the essential factors to consider when selecting the ideal data store for your startup.
 
-### [Week 8: Getting started with Gen AI](/startups/learn/getting-started-with-gen-ai)
+### [Week 8: Getting started with Gen AI](https://aws.amazon.com/startups/learn/getting-started-with-gen-ai)
 
 Embark on an exploration of Generative AI, starting with a comprehensive overview of its diverse applications. This session lays the groundwork by detailing the basics of AI and machine learning, emphasizing the revolutionary impact of Generative AI for businesses.

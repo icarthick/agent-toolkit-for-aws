@@ -11,7 +11,7 @@ The rise of generative AI is marking a new era in productivity and possibilities
 
 Today's startups can't afford to overlook the benefits generative AI can offer as they develop their business and build toward profitability. Both technical and non-technical founders need to choose a generative AI learning path that will help them understand this technology's transformative potential.
 
-The right learning resources can enhance your understanding of generative AI and empower your organization to leverage this technology across [many different use cases](/startups/learn/generative-ai). Here's what we recommend to choose an efficient, effective generative AI learning path.
+The right learning resources can enhance your understanding of generative AI and empower your organization to leverage this technology across [many different use cases](https://aws.amazon.com/startups/learn/generative-ai). Here's what we recommend to choose an efficient, effective generative AI learning path.
 
 ---
 
@@ -23,7 +23,7 @@ The most common use of generative AI is when creating branded chatbots, developi
 
 ### Better Resource Allocation
 
-Generative AI can automate a wide range of menial tasks that no longer require human labor. By automating these workloads and reassigning human workers to focus on more complicated tasks, businesses can optimize their internal resource allocation and [increase their overall productivity](/startups/learn/generative-ai-the-next-productivity-frontier).
+Generative AI can automate a wide range of menial tasks that no longer require human labor. By automating these workloads and reassigning human workers to focus on more complicated tasks, businesses can optimize their internal resource allocation and [increase their overall productivity](https://aws.amazon.com/startups/learn/generative-ai-the-next-productivity-frontier).
 
 ### Accelerate Product Development
 
@@ -33,7 +33,7 @@ Founders can use generative AI to explore a wider range of product possibilities
 
 ### Cost Reduction
 
-By accelerating coding, testing, and other key creative and development processes, [startups should be able to cut costs](/startups/learn/how-startups-lower-ai-ml-costs-and-innovate-with-aws-inferentia) across a wide range of business activities.
+By accelerating coding, testing, and other key creative and development processes, [startups should be able to cut costs](https://aws.amazon.com/startups/learn/how-startups-lower-ai-ml-costs-and-innovate-with-aws-inferentia) across a wide range of business activities.
 
 This combination of cost-efficiencies with performance gains is similar to how Amazon Web Services reduced computing, storage, and networking costs for startups.
 
@@ -45,7 +45,7 @@ At the beginning of this learning path, educational courses can be a versatile r
 
 Here are some of the learning resource options you may consider:
 
-- Blog post: [Building generative AI applications for your startup](/startups/learn/building-generative-ai-applications-for-your-startup#overview)
+- Blog post: [Building generative AI applications for your startup](https://aws.amazon.com/startups/learn/building-generative-ai-applications-for-your-startup#overview)
 - Introductory video (10 min): [Generative AI for Executives](https://explore.skillbuilder.aws/learn/course/external/view/elearning/16666/generative-ai-for-executives)
 - AWS Skill Builder Course (90 min): [Generative AI Learning Plan for Decision Makers](https://explore.skillbuilder.aws/learn/public/learning_plan/view/1909/generative-ai-learning-plan-for-decision-makers)
 
@@ -59,7 +59,7 @@ Looking for a basic introduction to generative AI? The following courses will he
 
 ### Accelerator Programs
 
-[Accelerator programs](/startups/accelerators) can be a business-defining opportunity for startups and founders, offering mentorship, education, and other forms of support in exchange for business equity.
+[Accelerator programs](https://aws.amazon.com/startups/accelerators) can be a business-defining opportunity for startups and founders, offering mentorship, education, and other forms of support in exchange for business equity.
 
 Generative AI accelerator programs are designed to equip startups with the right tools and expertise to achieve AI-driven innovation. Several generative AI accelerators have been developed to spur business growth in this emerging field, including:
 
@@ -136,4 +136,4 @@ Check each learning resource for available support channels such as forums, help
 
 From generative AI courses to accelerator programs and other learning tools, startup leaders should explore the rich variety of generative AI courses available to them. Continuous learning and hands-on practice will put you and your business in a position to leverage these innovative capabilities as you pursue your most ambitious professional goals.
 
-[AWS Activate](/startups) offers an extensive library of quality learning resources designed specifically for startup leaders. [Browse our current offerings](/startups/learn) to find out how AWS Startups can help you grow your business.
+[AWS Activate](/startups) offers an extensive library of quality learning resources designed specifically for startup leaders. [Browse our current offerings](https://aws.amazon.com/startups/learn) to find out how AWS Startups can help you grow your business.

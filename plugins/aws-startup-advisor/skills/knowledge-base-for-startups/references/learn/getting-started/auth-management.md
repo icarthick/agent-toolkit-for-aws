@@ -35,11 +35,11 @@ Protecting your users' trust is paramount. Join us as we unveil the complexities
 
 ## Related Learning Paths
 
-### [Week 2: Building your backend](/startups/learn/building-your-backend)
+### [Week 2: Building your backend](https://aws.amazon.com/startups/learn/building-your-backend)
 
 A robust backend is the backbone of any successful application. This introduction sets the stage for understanding the critical elements of backend architecture. You'll learn why strategic planning is essential and discover the diverse compute options available on AWS.
 
-### [Week 4: Managing customer interactions](/startups/learn/managing-customer-interactions)
+### [Week 4: Managing customer interactions](https://aws.amazon.com/startups/learn/managing-customer-interactions)
 
 Growth is great, but it shouldn't come at the cost of customer experience. Discover how to expand your reach without losing that personal touch.
 
@@ -47,5 +47,5 @@ Growth is great, but it shouldn't come at the cost of customer experience. Disco
 
 ## Navigation
 
-- [Learn](/startups/learn) - Learning resources
-- [View all learning paths](/startups/learn/paths)
+- [Learn](https://aws.amazon.com/startups/learn) - Learning resources
+- [View all learning paths](https://aws.amazon.com/startups/learn/paths)

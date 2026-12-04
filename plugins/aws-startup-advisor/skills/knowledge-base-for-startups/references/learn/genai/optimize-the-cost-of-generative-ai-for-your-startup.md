@@ -27,7 +27,7 @@ Whether you're a seasoned AI practitioner or a newcomer to the generative AI lan
 
 ## Related Resources
 
-- [Learn](/startups/learn) - Learning resources for startups
-- [Generative AI Articles](/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
-- [Startup Resources](/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
-- [Building Solutions](/startups/build) - Ready-to-use tools and guides to accelerate development
+- [Learn](https://aws.amazon.com/startups/learn) - Learning resources for startups
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
+- [Startup Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
+- [Building Solutions](https://aws.amazon.com/startups/build) - Ready-to-use tools and guides to accelerate development

@@ -33,11 +33,11 @@ A robust backend is the backbone of any successful application. This introductio
 
 ## Related learning paths
 
-### [Week 1: Building your frontend](/startups/learn/building-your-frontend)
+### [Week 1: Building your frontend](https://aws.amazon.com/startups/learn/building-your-frontend)
 
 Front-end development is the face of your product: the first impression that can make or break user experience. Join us as we dive into the fast-paced world of front-end development, where the right choices can transform a good product into a great one.
 
-### [Week 3: Authentication and customer management](/startups/learn/auth-management)
+### [Week 3: Authentication and customer management](https://aws.amazon.com/startups/learn/auth-management)
 
 Protecting your users' trust is paramount. Join us as we unveil the complexities of authentication and customer data management, often hidden like the bulk of an iceberg. Learn why robust security is essential for building a thriving startup.
 
@@ -45,13 +45,13 @@ Protecting your users' trust is paramount. Join us as we unveil the complexities
 
 ## Navigation
 
-- [Learn](/startups/learn) - Learning resources
+- [Learn](https://aws.amazon.com/startups/learn) - Learning resources
 - [Home](/startups) - AWS Startups home
-- [AWS Credits](/startups/credits) - Information about AWS credits
-- [Offers](/startups/offers) - Offers from AWS Activate
-- [Events](/startups/events) - AWS Startup events
-- [Programs](/startups/programs) - AWS Startup programs
-- [Build](/startups/build) - Building solutions
-- [FAQ](/startups/faq) - Frequently asked questions
-- [Providers](/startups/providers) - Provider resources
-- [Showcase](/startups/showcase) - Browse startups on AWS
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Information about AWS credits
+- [Offers](https://aws.amazon.com/startups/offers) - Offers from AWS Activate
+- [Events](https://aws.amazon.com/startups/events) - AWS Startup events
+- [Programs](https://aws.amazon.com/startups/programs) - AWS Startup programs
+- [Build](https://aws.amazon.com/startups/build) - Building solutions
+- [FAQ](https://aws.amazon.com/startups/faq) - Frequently asked questions
+- [Providers](https://aws.amazon.com/startups/providers) - Provider resources
+- [Showcase](https://aws.amazon.com/startups/showcase) - Browse startups on AWS

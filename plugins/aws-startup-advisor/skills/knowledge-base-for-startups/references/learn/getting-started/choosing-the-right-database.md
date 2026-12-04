@@ -39,6 +39,6 @@ Choosing the right database is like picking the perfect car – it's a journey t
 
 ## Related Learning Paths
 
-- [Week 5: Building scalable distributed architecture](/startups/learn/building-scalable-distributed-architecture) - Ready to build a scalable architecture that can handle explosive growth? Let's dive in. We'll explore the foundational concepts that will transform your startup from a promising idea into a robust, scalable powerhouse.
+- [Week 5: Building scalable distributed architecture](https://aws.amazon.com/startups/learn/building-scalable-distributed-architecture) - Ready to build a scalable architecture that can handle explosive growth? Let's dive in. We'll explore the foundational concepts that will transform your startup from a promising idea into a robust, scalable powerhouse.
 
-- [Week 7: Software engineering](/startups/learn/software-engineering) - Ready to turn your engineering dreams into reality? Let's dive into the world of building software with purpose. This isn't just about coding; it's about aligning your team's efforts with your business goals.
+- [Week 7: Software engineering](https://aws.amazon.com/startups/learn/software-engineering) - Ready to turn your engineering dreams into reality? Let's dive into the world of building software with purpose. This isn't just about coding; it's about aligning your team's efforts with your business goals.

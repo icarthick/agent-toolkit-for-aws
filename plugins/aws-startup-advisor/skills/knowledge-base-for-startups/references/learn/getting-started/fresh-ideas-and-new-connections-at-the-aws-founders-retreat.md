@@ -13,7 +13,7 @@ For underrepresented founders, this challenge is only amplified. Startup communi
 
 The two-day event, held in collaboration with [Techstars](https://www.techstars.com/), gave 12 founders a chance to step away from day-to-day startup life to focus on their story, refine their go-to-market strategy, and connect with investors face-to-face.
 
-The cohort of startups was made up of 12 selected finalists from the NYC, Atlanta, London, and Mexico City stops of the [AWS Impact Bootcamps](/startups/learn/aws-impact-bootcamps-celebrating-progress-and-looking-ahead), a series of two-day startup workshops for underrepresented founders. The finalists, hand-picked from hundreds of global participants, represent the next generation of founders tackling real-world problems with fresh ideas.
+The cohort of startups was made up of 12 selected finalists from the NYC, Atlanta, London, and Mexico City stops of the [AWS Impact Bootcamps](https://aws.amazon.com/startups/learn/aws-impact-bootcamps-celebrating-progress-and-looking-ahead), a series of two-day startup workshops for underrepresented founders. The finalists, hand-picked from hundreds of global participants, represent the next generation of founders tackling real-world problems with fresh ideas.
 
 During the retreat, founders participated in hands-on storytelling sessions, hot seats, and honest group discussions to stress test their pitches and overall value propositions. As a network of peers, the founders were able to ask each other the right questions, provide valuable feedback, and help carry each other's visions forward.
 
@@ -25,4 +25,4 @@ The AWS Founders Retreat marks the next step in AWS's commitment to expanding ac
 
 ---
 
-_Source: [AWS Startups - Learn](/startups/learn)_
+_Source: [AWS Startups - Learn](https://aws.amazon.com/startups/learn)_

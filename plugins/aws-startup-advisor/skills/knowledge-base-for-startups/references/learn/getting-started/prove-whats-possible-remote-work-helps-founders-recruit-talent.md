@@ -60,4 +60,4 @@ Just as cloud computing has freed startups from needing to invest in their own c
 
 ---
 
-_Source: [AWS Startups](/startups/learn)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn)_

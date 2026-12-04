@@ -17,4 +17,4 @@ This page features a video resource from AWS Startups about building the foundat
 
 ### Navigation
 
-- [Learn](/startups/learn) → Building the foundation for your cloud environment
+- [Learn](https://aws.amazon.com/startups/learn) → Building the foundation for your cloud environment

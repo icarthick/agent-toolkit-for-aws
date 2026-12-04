@@ -15,7 +15,7 @@ Learn about serverless, containers, and monolithic web apps, and choose the best
 
 ## Related Resources
 
-- [AWS Startups Learning Resources](/startups/learn)
+- [AWS Startups Learning Resources](https://aws.amazon.com/startups/learn)
 - [AWS Startups Home](/startups)
 
 ---

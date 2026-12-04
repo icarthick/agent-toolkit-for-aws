@@ -81,4 +81,4 @@ Megan Dubinsky is a Senior Field Marketing Manager working with Startup customer
 
 ---
 
-_Source: [AWS Startups](/startups/learn/andreessen-horowitz-cofounder-ben-horowitz-on-the-cloud-weathering-economic-turmoil-and-building-lasting-relationships)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn/andreessen-horowitz-cofounder-ben-horowitz-on-the-cloud-weathering-economic-turmoil-and-building-lasting-relationships)_

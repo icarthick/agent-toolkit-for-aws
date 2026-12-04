@@ -5,7 +5,7 @@ title: "How Lazarus is solving the world's toughest problems with laser-targeted
 
 ## How Lazarus is solving the world's toughest problems with laser-targeted models
 
-_AWS Startups > [Learn](/startups/learn)_
+_AWS Startups > [Learn](https://aws.amazon.com/startups/learn)_
 
 Technology can solve the biggest challenges we face today—but it takes purpose-driven innovation to make that happen. That goes beyond economic impact and demands that we focus on more than finances alone. At a time when AI is reshaping how we live and work, foundation models (FMs) built with purpose can do amazing things, from helping us track down criminal networks to improving medical care.
 

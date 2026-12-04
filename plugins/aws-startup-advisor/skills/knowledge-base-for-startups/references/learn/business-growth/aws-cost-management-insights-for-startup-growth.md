@@ -15,8 +15,8 @@ Get expert tips on managing AWS costs for your startup. Navigate cost transparen
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
-- [AWS Credits](/startups/credits) - Information about AWS credits for startups
-- [Technical Resources](/startups/learn/technical-resources) - Technical guides and learning resources
-- [Business Guidance](/startups/learn/business-guidance) - Expert strategies for startups
-- [Contact Us](/startups/contact-us) - Get in touch with AWS Startups team
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Information about AWS credits for startups
+- [Technical Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides and learning resources
+- [Business Guidance](https://aws.amazon.com/startups/learn/business-guidance) - Expert strategies for startups
+- [Contact Us](https://aws.amazon.com/startups/contact-us) - Get in touch with AWS Startups team

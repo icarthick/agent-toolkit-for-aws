@@ -7,7 +7,7 @@ title: "Innovation in Motion: Week One of GAIA 2025"
 
 In October, teams from 40 visionary startups gathered in Seattle. They represent a broad range of industries spanning robotics, manufacturing, life sciences, cybersecurity, fintech, media—and more. These founders, co-founders, CTOs, COOs, and others are among the leading thinkers in their fields, the boldest builders of technology, and the savviest business minds in the startup ecosystem.
 
-What unites them in their mission is generative AI. Each brings a unique story, an ambitious vision of where their company is headed, and the transformative impact their technology will have. To help turn their big ideas into real-world solutions, they gathered in Seattle for the launch of the [AWS Generative AI Accelerator (GAIA) Program](/startups/learn/the-2025-aws-generative-ai-accelerator-40-startups-shooting-for-the-stars-) 2025.
+What unites them in their mission is generative AI. Each brings a unique story, an ambitious vision of where their company is headed, and the transformative impact their technology will have. To help turn their big ideas into real-world solutions, they gathered in Seattle for the launch of the [AWS Generative AI Accelerator (GAIA) Program](https://aws.amazon.com/startups/learn/the-2025-aws-generative-ai-accelerator-40-startups-shooting-for-the-stars-) 2025.
 
 ## GAIA: Fierce Competition and Ground-Breaking Technology
 

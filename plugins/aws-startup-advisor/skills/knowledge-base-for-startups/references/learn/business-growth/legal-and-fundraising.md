@@ -39,8 +39,8 @@ Strategies to prepare your startup for fundraising success.
 
 ## Related Resources
 
-- [Learn](/startups/learn) - Browse all learning resources
-- [AWS Credits](/startups/credits) - Get AWS credits for your startup
-- [Programs](/startups/programs) - Explore accelerators, lofts, and spotlights
-- [Build](/startups/build) - Ready-to-use tools and guides
-- [Contact Us](/startups/contact-us) - Get in touch with AWS Startups
+- [Learn](https://aws.amazon.com/startups/learn) - Browse all learning resources
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Get AWS credits for your startup
+- [Programs](https://aws.amazon.com/startups/programs) - Explore accelerators, lofts, and spotlights
+- [Build](https://aws.amazon.com/startups/build) - Ready-to-use tools and guides
+- [Contact Us](https://aws.amazon.com/startups/contact-us) - Get in touch with AWS Startups

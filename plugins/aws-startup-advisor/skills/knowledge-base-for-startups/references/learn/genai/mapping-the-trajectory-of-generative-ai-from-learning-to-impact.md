@@ -17,11 +17,11 @@ Generative AI has taken the world by storm, and we're starting to see its potent
 
 ## Related Resources
 
-- [Learn](/startups/learn) - Learning resources for startups
-- [Generative AI Articles](/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
-- [Startup Resources](/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
-- [Building Solutions](/startups/build) - Ready-to-use tools and guides to accelerate development
-- [Customer Stories](/startups/learn/featured-customers) - Startup success stories from AWS customers
-- [Business Guidance](/startups/learn/business-guidance) - Expert strategies to propel your startup forward
-- [AWS Credits](/startups/credits) - Get AWS credits for your startup
-- [Programs](/startups/programs) - AWS Startup programs including Accelerators, Lofts, and Spotlights
+- [Learn](https://aws.amazon.com/startups/learn) - Learning resources for startups
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
+- [Startup Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
+- [Building Solutions](https://aws.amazon.com/startups/build) - Ready-to-use tools and guides to accelerate development
+- [Customer Stories](https://aws.amazon.com/startups/learn/featured-customers) - Startup success stories from AWS customers
+- [Business Guidance](https://aws.amazon.com/startups/learn/business-guidance) - Expert strategies to propel your startup forward
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Get AWS credits for your startup
+- [Programs](https://aws.amazon.com/startups/programs) - AWS Startup programs including Accelerators, Lofts, and Spotlights

@@ -53,4 +53,4 @@ Bilal Dayeh is a Senior Technical Account Manager on the AWS Enterprise Support 
 
 ---
 
-_Source: [AWS Startups Learn](/startups/learn)_
+_Source: [AWS Startups Learn](https://aws.amazon.com/startups/learn)_

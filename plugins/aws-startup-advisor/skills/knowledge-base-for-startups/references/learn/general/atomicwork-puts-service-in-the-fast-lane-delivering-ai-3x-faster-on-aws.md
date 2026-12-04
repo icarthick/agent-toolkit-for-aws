@@ -39,4 +39,4 @@ Security, scalability, confidence: these are three must-haves for any startup, a
 
 ---
 
-_Related: [Learn](/startups/learn)_
+_Related: [Learn](https://aws.amazon.com/startups/learn)_

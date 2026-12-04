@@ -34,7 +34,7 @@ The AWS Startups team comprises experts from across the global ecosystem, includ
 
 ### Technical support
 
-Sometimes, you need immediate, expert help with AWS infrastructure, billing questions, or product configuration. [AWS Premium Support](https://aws.amazon.com/premiumsupport/plans/) offers various plans designed to fit your business and technical needs. AWS Activate Credits can be used with both the Developer Support Plan and the Business Support Plan. You can learn more about both at [AWS Support Plans and Activate Credits](/startups/learn/overview-aws-support-plans-and-activate-credits).
+Sometimes, you need immediate, expert help with AWS infrastructure, billing questions, or product configuration. [AWS Premium Support](https://aws.amazon.com/premiumsupport/plans/) offers various plans designed to fit your business and technical needs. AWS Activate Credits can be used with both the Developer Support Plan and the Business Support Plan. You can learn more about both at [AWS Support Plans and Activate Credits](https://aws.amazon.com/startups/learn/overview-aws-support-plans-and-activate-credits).
 
 ### Programs and resources
 
