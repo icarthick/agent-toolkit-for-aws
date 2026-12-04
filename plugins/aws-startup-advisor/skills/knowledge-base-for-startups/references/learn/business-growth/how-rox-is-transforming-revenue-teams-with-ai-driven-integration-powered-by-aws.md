@@ -36,7 +36,7 @@ After observing this first-hand in multiple leading B2B software as a service (S
 
 ## How Rox leverages AWS to power the vertical revenue stack
 
-Rox is a proud participant in the [Amazon Web Services (AWS) Startups Activate program](/startups), a program that helps startups bring their ideas to life with aligned business support and provided [Activate credits](/startups/credits).
+Rox is a proud participant in the [Amazon Web Services (AWS) Startups Activate program](/startups), a program that helps startups bring their ideas to life with aligned business support and provided [Activate credits](https://aws.amazon.com/startups/credits).
 
 With infrastructure built from the ground up using a variety of AWS services, Rox benefited immensely from the robust expertise of AWS. This freed them to focus on building and scaling their solution efficiently.
 
@@ -100,8 +100,8 @@ Contact an [AWS Representative](https://aws.amazon.com/contact-us/) for more inf
 
 ### Further reading:
 
-- Visit the AWS Startups [Learn](/startups/learn) page, featuring informational articles, technical guidance, and blogs showcasing other AWS-powered startups that are changing the game.
-- Have the next best startup idea? Check out how [AWS Startups](/startups/build) can help you build it.
+- Visit the AWS Startups [Learn](https://aws.amazon.com/startups/learn) page, featuring informational articles, technical guidance, and blogs showcasing other AWS-powered startups that are changing the game.
+- Have the next best startup idea? Check out how [AWS Startups](https://aws.amazon.com/startups/build) can help you build it.
 - Join [AWS Activate](/startups), our flagship startup program home to over 280,000 startups. Get personalized AWS expertise, access exclusive programs and discounts, and utilize a robust set of tech tools meant to power your innovation.
 - Rox AI just secured $50M in funding from 40+ angel investors – learn more [about the Rox AI launch](https://www.rox.com/launch).
 

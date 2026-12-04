@@ -59,4 +59,4 @@ Meaghan Casey is a Venture Capital Business Development Manager, helping the mos
 
 ---
 
-_Related: [Learn more resources](/startups/learn)_
+_Related: [Learn more resources](https://aws.amazon.com/startups/learn)_

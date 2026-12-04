@@ -5,7 +5,7 @@ title: "Aible Empowers Business Users to Build AI with AWS and NVIDIA"
 
 ## Aible Empowers Business Users to Build AI with AWS and NVIDIA
 
-_Source: [AWS Startups](/startups/learn)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn)_
 
 ---
 

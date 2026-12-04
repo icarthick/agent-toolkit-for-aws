@@ -63,4 +63,4 @@ Predictice's continuing relationship with AWS supports the company's ambitions t
 
 ---
 
-_Source: [AWS Startups](/startups/learn)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn)_

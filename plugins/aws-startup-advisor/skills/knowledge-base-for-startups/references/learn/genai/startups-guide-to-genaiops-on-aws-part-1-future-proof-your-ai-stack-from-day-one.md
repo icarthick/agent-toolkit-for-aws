@@ -59,7 +59,7 @@ The AWS GenAIOps pipeline encompasses five interconnected stages. The entire wor
 
 The complexity and focus within each pipeline stage evolves with your startup's maturity. For example, if you're an early-stage startup, your teams will be building MVPs that typically prioritize rapid experimentation and basic safety guardrails, whereas if you're a scaling startup, you'll need more sophisticated observability systems, governance frameworks, and cost optimization strategies.
 
-Below, we provide a high-level overview of each stage. [Part 2](/startups/learn/startups-guide-to-genaiops-on-aws-part-2-essentials) and [Part 3](/startups/learn/startups-guide-to-genaiops-on-aws-part-three-towards-production-excellence) of this series will dive deep into the specific practices, tools, and services for implementing these stages based on your startup's maturity level.
+Below, we provide a high-level overview of each stage. [Part 2](https://aws.amazon.com/startups/learn/startups-guide-to-genaiops-on-aws-part-2-essentials) and [Part 3](https://aws.amazon.com/startups/learn/startups-guide-to-genaiops-on-aws-part-three-towards-production-excellence) of this series will dive deep into the specific practices, tools, and services for implementing these stages based on your startup's maturity level.
 
 ### Data Engineering and Management
 
@@ -112,8 +112,8 @@ This integrated approach lets you focus on building differentiated AI features w
 
 GenAIOps plays a critical role in your startup's operations and by adopting this framework from day one, you'll be setting yourself up for long-term success. In the upcoming parts of this series, we'll take a deeper dive into practical, stage-specific implementations of GenAIOps on AWS.
 
-- [Part 2](/startups/learn/startups-guide-to-genaiops-on-aws-part-2-essentials) focuses on essential GenAIOps practices for startups in earlier stages of their journey, helping you establish the right foundation while maintaining agility.
-- [Part 3](/startups/learn/startups-guide-to-genaiops-on-aws-part-three-towards-production-excellence) explores advanced GenAIOps strategies for when you're entering the scale stage, ensuring robust, efficient, and sustainable AI operations to support your startup's growth.
+- [Part 2](https://aws.amazon.com/startups/learn/startups-guide-to-genaiops-on-aws-part-2-essentials) focuses on essential GenAIOps practices for startups in earlier stages of their journey, helping you establish the right foundation while maintaining agility.
+- [Part 3](https://aws.amazon.com/startups/learn/startups-guide-to-genaiops-on-aws-part-three-towards-production-excellence) explores advanced GenAIOps strategies for when you're entering the scale stage, ensuring robust, efficient, and sustainable AI operations to support your startup's growth.
 
 Whether you're just starting your AI journey or looking to optimize your existing operations, this series will provide actionable insights and AWS-specific recommendations for each stage of growth.
 

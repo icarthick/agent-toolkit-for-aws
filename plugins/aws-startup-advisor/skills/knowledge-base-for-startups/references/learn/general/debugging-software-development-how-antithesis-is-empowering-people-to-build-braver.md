@@ -59,4 +59,4 @@ Excited to quickly feed into developers' iteration loops and empower them to bui
 
 ---
 
-_Related: [Learn](/startups/learn)_
+_Related: [Learn](https://aws.amazon.com/startups/learn)_

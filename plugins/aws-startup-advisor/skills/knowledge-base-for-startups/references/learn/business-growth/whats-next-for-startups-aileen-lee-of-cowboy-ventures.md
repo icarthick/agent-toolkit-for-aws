@@ -5,7 +5,7 @@ title: "What's next for startups: Aileen Lee of Cowboy Ventures"
 
 ## What's next for startups: Aileen Lee of Cowboy Ventures
 
-> [Learn](/startups/learn) > What's next for startups: Aileen Lee of Cowboy Ventures
+> [Learn](https://aws.amazon.com/startups/learn) > What's next for startups: Aileen Lee of Cowboy Ventures
 
 ## Overview
 

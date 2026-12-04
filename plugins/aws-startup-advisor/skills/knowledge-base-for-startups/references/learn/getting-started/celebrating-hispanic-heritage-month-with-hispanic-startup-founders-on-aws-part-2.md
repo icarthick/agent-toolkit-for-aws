@@ -7,7 +7,7 @@ title: "Celebrating Hispanic Heritage Month with Hispanic Startup Founders on AW
 
 _At AWS, we know that building a dream is best achieved by having support from people like you who want to get where you're going as much as you do. To [celebrate Hispanic Heritage Month](https://www.aboutamazon.com/news/workplace/amazon-celebrates-hispanic-heritage-month-2022), we're recognizing the achievements and contributions of Hispanic and Latino Americans who have inspired others to achieve success._
 
-_This [series of blog posts](/startups/learn/celebrating-hispanic-heritage-month-with-hispanic-startup-founders-on-aws-part-1) features Hispanic founders who share their unique challenges, aspirations, and how AWS helps them carry out their missions._
+_This [series of blog posts](https://aws.amazon.com/startups/learn/celebrating-hispanic-heritage-month-with-hispanic-startup-founders-on-aws-part-1) features Hispanic founders who share their unique challenges, aspirations, and how AWS helps them carry out their missions._
 
 ## Gallus Insights: Solutions Built from Entrepreneurial Spirit
 

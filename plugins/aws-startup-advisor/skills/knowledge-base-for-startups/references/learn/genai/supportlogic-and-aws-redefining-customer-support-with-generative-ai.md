@@ -19,7 +19,7 @@ Using Amazon Bedrock allowed SupportLogic to unlock the advanced capabilities of
 
 Discover how the collaboration has unlocked new opportunities for SupportLogic and enabled new ways of working for its customers.
 
-[Access AWS startup resources today](/startups/credits)
+[Access AWS startup resources today](https://aws.amazon.com/startups/credits)
 
 ---
 

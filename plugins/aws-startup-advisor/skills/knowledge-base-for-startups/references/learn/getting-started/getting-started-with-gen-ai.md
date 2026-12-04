@@ -35,10 +35,10 @@ Embark on an exploration of Generative AI, starting with a comprehensive overvie
 
 ## Related learning paths
 
-### [Week 7: Software engineering](/startups/learn/software-engineering)
+### [Week 7: Software engineering](https://aws.amazon.com/startups/learn/software-engineering)
 
 Ready to turn your engineering dreams into reality? Let's dive into the world of building software with purpose. This isn't just about coding; it's about aligning your team's efforts with your business goals.
 
-### [Week 9: Leveraging vendors to move faster](/startups/learn/leveraging-vendors-to-move-faster)
+### [Week 9: Leveraging vendors to move faster](https://aws.amazon.com/startups/learn/leveraging-vendors-to-move-faster)
 
 Master the art of software procurement and watch your startup soar. We'll dive into the world of build vs. buy, sharing real-world tips for making smart decisions that save time and money.

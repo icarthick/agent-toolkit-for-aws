@@ -30,12 +30,12 @@ This learning path consists of 8 lessons covering key concepts for understanding
 
 ## Related Learning Paths
 
-- [Week 1: Building your frontend](/startups/learn/building-your-frontend) - Front-end development is the face of your product: the first impression that can make or break user experience. Join us as we dive into the fast-paced world of front-end development, where the right choices can transform a good product into a great one.
+- [Week 1: Building your frontend](https://aws.amazon.com/startups/learn/building-your-frontend) - Front-end development is the face of your product: the first impression that can make or break user experience. Join us as we dive into the fast-paced world of front-end development, where the right choices can transform a good product into a great one.
 
 ---
 
 ## Additional Resources
 
-- [View all learning paths](/startups/learn/paths)
+- [View all learning paths](https://aws.amazon.com/startups/learn/paths)
 - [AWS Startups Home](/startups)
-- [AWS Startups Learn](/startups/learn)
+- [AWS Startups Learn](https://aws.amazon.com/startups/learn)

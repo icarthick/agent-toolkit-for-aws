@@ -69,4 +69,4 @@ The AWS Startups Content Marketing Team collaborates with startups of all sizes 
 
 ---
 
-[← Back to Learn](/startups/learn)
+[← Back to Learn](https://aws.amazon.com/startups/learn)

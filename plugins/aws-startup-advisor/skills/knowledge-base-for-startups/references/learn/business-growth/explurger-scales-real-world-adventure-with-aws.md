@@ -45,4 +45,4 @@ AWS supports startups at every stage of their journey, helping young organizatio
 
 ---
 
-_Source: [AWS Startups - Learn](/startups/learn)_
+_Source: [AWS Startups - Learn](https://aws.amazon.com/startups/learn)_

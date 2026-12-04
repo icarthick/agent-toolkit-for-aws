@@ -23,7 +23,7 @@ This is a video resource. The video is hosted via Vidyard and covers fundraising
 
 ## Related Resources
 
-- [Learn](/startups/learn) - Browse all AWS Startups learning resources
-- [AWS Credits](/startups/credits) - Apply for AWS Activate Credits
-- [Offers](/startups/offers) - Exclusive offers for startups
-- [Programs](/startups/programs) - AWS Startup programs including Accelerators, Lofts, and Spotlights
+- [Learn](https://aws.amazon.com/startups/learn) - Browse all AWS Startups learning resources
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Apply for AWS Activate Credits
+- [Offers](https://aws.amazon.com/startups/offers) - Exclusive offers for startups
+- [Programs](https://aws.amazon.com/startups/programs) - AWS Startup programs including Accelerators, Lofts, and Spotlights

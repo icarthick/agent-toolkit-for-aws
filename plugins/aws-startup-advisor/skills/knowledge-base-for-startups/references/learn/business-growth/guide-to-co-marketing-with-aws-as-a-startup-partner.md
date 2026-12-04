@@ -15,7 +15,7 @@ AWS offer three go-to-market (GTM) motions for co-marketing:
 2. **AWS-led:** AWS primarily manages customer opportunities, content development, and campaign creation.
 3. **Co-branded:** Collaborate with AWS to share marketing investments and jointly manage campaign execution.
 
-Once you've completed your APN membership and have reviewed the [co-marketing and co-selling best practices](/startups/learn/7-best-practice-tips-for-co-marketing-and-co-selling-with-aws), you're ready to maximize the AWS brand value and launch your co-marketing journey. The following guide outlines the five essential stages of co-marketing with AWS:
+Once you've completed your APN membership and have reviewed the [co-marketing and co-selling best practices](https://aws.amazon.com/startups/learn/7-best-practice-tips-for-co-marketing-and-co-selling-with-aws), you're ready to maximize the AWS brand value and launch your co-marketing journey. The following guide outlines the five essential stages of co-marketing with AWS:
 
 1. Create a joint marketing plan
 2. Secure funding

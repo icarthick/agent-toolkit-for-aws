@@ -5,7 +5,7 @@ title: "Revolutionizing Music Production: How Jim Jones Launched Quarantine Stud
 
 ## Revolutionizing Music Production: How Jim Jones Launched Quarantine Studios with AWS
 
-**Category:** [Underrepresented Founders](/startups/learn)
+**Category:** [Underrepresented Founders](https://aws.amazon.com/startups/learn)
 
 ## Overview
 

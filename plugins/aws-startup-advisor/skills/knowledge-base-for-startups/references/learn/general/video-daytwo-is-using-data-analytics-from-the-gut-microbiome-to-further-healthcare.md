@@ -27,4 +27,4 @@ The AWS Startups Content Marketing Team collaborates with startups of all sizes 
 
 ---
 
-_Source: [AWS Startups](/startups/learn/video-daytwo-is-using-data-analytics-from-the-gut-microbiome-to-further-healthcare)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn/video-daytwo-is-using-data-analytics-from-the-gut-microbiome-to-further-healthcare)_

@@ -182,6 +182,6 @@ If you're ready to explore AI analytics solutions, head to [AWS Startups](https:
 
 - On the [AWS Data for Startups](https://aws.amazon.com/startups/data/) page, discover tools and guidance on structuring and managing data effectively—an essential prerequisite for AI success.
 
-- Get inspired by learning how to build AI-driven experiences through the [Generative AI Apps](/startups/learn/building-generative-ai-applications-for-your-startup) resource page.
+- Get inspired by learning how to build AI-driven experiences through the [Generative AI Apps](https://aws.amazon.com/startups/learn/building-generative-ai-applications-for-your-startup) resource page.
 
-- Learn from a real-world example of scaling serverless solutions by exploring this [cloud-optimized case study](/startups/learn/building-serverless-on-aws-to-scale-ramps-fast-growing-finance-automation-platform).
+- Learn from a real-world example of scaling serverless solutions by exploring this [cloud-optimized case study](https://aws.amazon.com/startups/learn/building-serverless-on-aws-to-scale-ramps-fast-growing-finance-automation-platform).

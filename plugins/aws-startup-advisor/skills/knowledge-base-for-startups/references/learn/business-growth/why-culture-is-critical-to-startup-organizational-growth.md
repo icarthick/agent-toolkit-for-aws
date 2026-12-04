@@ -43,4 +43,4 @@ Hannah Wall is the Head of Startups Content Marketing. She has 15+ years of expe
 
 ---
 
-_Source: [AWS Startups](/startups/learn/why-culture-is-critical-to-startup-organizational-growth)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn/why-culture-is-critical-to-startup-organizational-growth)_
