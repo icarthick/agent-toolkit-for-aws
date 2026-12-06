@@ -17,6 +17,7 @@ Read from `$MIGRATION_DIR/`:
 - `preferences.json` (REQUIRED) — User preferences including target region, sizing, compliance
 - `gcp-resource-clusters.json` (REQUIRED) — Cluster dependency graph for ordering
 - `estimation-infra.json` (REQUIRED) — Balanced baseline and its sizing assumptions
+- `gcp-resource-inventory.json` (read if present) — Discovered resources' `config` labels and `raw_hcl`, used only to pick `environment` (Step 2)
 
 Reference files (read as needed): `references/design-refs/index.md` and domain-specific files (compute.md, database.md, storage.md, networking.md, messaging.md, security.md, ai.md).
 
@@ -236,7 +237,14 @@ Always emitted. The baseline applies account-wide security controls that should 
 
 ## Step 2: Generate variables.tf
 
-**Global variables (always include):** `aws_region` (from `preferences.json` target_region), `project_name`, `environment` (from `preferences.json`), `migration_id`, and the fill-once contact variables `operations_email`, `billing_email`, `security_email` (type `string`, **no default** — plan fails until set).
+**Global variables (always include):** `aws_region` (from `preferences.json` target_region), `project_name`, `environment` (see below), `migration_id`, and the fill-once contact variables `operations_email`, `billing_email`, `security_email` (type `string`, **no default** — plan fails until set).
+
+**`environment` value:** take it from the discovered source, in this order:
+
+1. **One value the source declares, consistently.** Look for an `environment` or `env` key in the source: a label in `gcp-resource-inventory.json` resource `config` or `raw_hcl`, a value for that key in the source `*.tfvars`, or the default of a `variable "environment"` / `variable "env"` block. Read only that key from `*.tfvars` (Discover Step 0 secret hygiene still applies). A label whose value is an expression (e.g. `var.environment`) counts only once it resolves through those tfvars or that default; otherwise it declares no value. When every literal value found is the same (e.g. `"dev"`), use it.
+2. **Otherwise `production`.** No value found, or more than one distinct value: use `production`. When the source has several distinct values, say so in the variable's description and comment (e.g. `# default: source declares "dev" and "staging"`).
+
+Never use a value the source does not contain. Set it as the `environment` variable's default and in `terraform.tfvars.example` (Step 2b).
 
 **Placeholder guards (REQUIRED):** `terraform validate` passes on syntactically valid placeholders — a user can `apply` with `TODO-ops@example.com` as their account security contact and never know. Every variable whose value cannot be inferred (the contact emails, ECR image URIs, and any other user-supplied value that ships with a placeholder in `terraform.tfvars.example`) MUST carry a `validation` block that rejects placeholder tokens, so the failure happens loudly at `terraform plan` with an actionable message:
 
@@ -265,11 +273,13 @@ Always emit `$MIGRATION_DIR/terraform/terraform.tfvars.example` alongside `varia
 
 aws_region   = "<target_region>"   # from preferences.json target_region
 project_name = "<your-project>"    # TODO: set your project name
-environment  = "production"        # TODO: dev | staging | production
+environment  = "<environment>"     # from the source's environment = "<environment>" (or: default: no single environment in the source); dev | staging | production
 migration_id = "<MMDD-HHMM>"       # from migration run ID
 
 # One entry per variable in variables.tf, with source annotation as comment
 ```
+
+The `environment` line carries the Step 2 value and names where it came from: `# from the source's environment = "dev"` when the source declares one, `# default: no single environment in the source` when it falls back to `production`. Keep the `dev | staging | production` hint either way.
 
 Also emit `$MIGRATION_DIR/terraform/.gitignore` with:
 
