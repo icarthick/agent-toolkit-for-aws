@@ -39,7 +39,7 @@ Read from `$MIGRATION_DIR/`:
   fragment then emits the core files plus `baseline.tf` only), `clusters[]` (workload
   grouping + tier), `deferred[]`, `target_region`, `cpu_architecture`.
 - `preferences.json` (REQUIRED) — `design_constraints`, `data.availability`, licensing,
-  identity, environment/region.
+  identity, region, and `global.environment_scope` (the `environment` default, Step 2).
 - `estimation-infra.json` (REQUIRED) — for the budget limit and the cost-tier README note.
 - `azure-resource-inventory.json` (REQUIRED) — source `config` for attribute population and
   the module/naming provenance (`config.tf_module`, `config.tf_address`).
@@ -274,6 +274,23 @@ inside `baseline.tf` (Step 2) — never from `security.tf`, a domain file, or an
   placeholder guard below rejects them at plan. Reference the three **only from
   `baseline.tf`** (alternate contacts, budget subscriber) — never from a domain file or an
   output — so the opt-out in Step 1.5 can remove them without leaving a dangling `var.*`.
+- **The `environment` default** (it names the state bucket and lock table and is in every
+  resource's `Environment` tag) comes from, in this order, and the first that yields a value
+  wins:
+  1. **exactly one value in `environment_scope.value` other than `default`** in
+     `preferences.json` — use it as is;
+  2. **otherwise, one consistent environment value the discovered source declares**, by the
+     same rules as `clarify-global.md` Q-A2 (a `variable "environment"` / `"env"` default,
+     that key in the source tfvars, a literal `environment` / `env` tag or label; read only
+     that key, under Discover's secret rule);
+  3. **otherwise `production`.**
+
+  The variable's `description`, and its `terraform.tfvars.example` line's comment, name
+  where the value came from (for example `# from environment_scope ["prod"]`,
+  `# from variable "environment" default in variables.tf`, or `# no environment identified;
+  defaulted to production`). With several scope values, use `production` and list them in
+  the comment. Never invent a value: an environment name that none of these three steps
+  produced does not appear in `variables.tf`.
 - **Per-service vars:** extract configurable values from each service's `aws_config`
   (instance classes, sizes, engine versions, capacities). Infer types; use `aws_config`
   values as defaults; deduplicate shared vars. Annotate each with its Azure source as a
@@ -366,7 +383,8 @@ For each domain with services in the manifest, populate resource attributes from
 ## Step 4: outputs.tf
 
 Output identifiers for key resources (VPC ID, DB endpoint, EB env URL, EKS cluster name)
-plus a **`migration_summary`** object with at least: `aws_region`, `environment`,
+plus a **`migration_summary`** object with at least: `aws_region`, `environment`
+(`migration_summary.environment = var.environment`, the Step 2 value, never a literal),
 `migration_id`, `service_count` (resources actually emitted in this `terraform/`),
 `accounted_count` (= `generation-warnings.json.accounted`: generated + deferred +
 skipped/folded — the SAME figure the report body states, so the Terraform summary, the
