@@ -67,7 +67,12 @@ licensing exposure and found none" is a different statement from silence.
       "value": "single-region",
       "default": "single-region"
     },
-    "environment_scope": { "disposition": "DETECTED", "value": ["prod"], "default": ["prod"] },
+    "environment_scope": {
+      "disposition": "DETECTED",
+      "value": ["prod"], // environment names in scope; ["default"] = no environment identified (see § Non-obvious defaults)
+      "default": ["prod"],
+      "source": "variable \"environment\" default \"prod\" in variables.tf"
+    },
     "migration_window": { "disposition": "PROPOSED", "value": null, "default": null }
   },
   "design_constraints": {
@@ -215,6 +220,16 @@ than `user_corrected`.
   (explicit, not deleted), and its key is removed from **both** `metadata` lists;
   `default`, `default_basis`, `largest_relational_db_gib`, and `size_coverage` stay for the
   audit trail.
+- **`global.environment_scope` lists the environment names in scope**, resolved by
+  `clarify-global.md` Q-A2: a value the source declares (a `variable "environment"` /
+  `"env"` default, that key in the source tfvars, or a literal `environment` / `env` tag or
+  label) takes precedence over the resource-group and name-pattern heuristic. Each entry is
+  an environment name such as `"prod"` or `"dev"`, and the DETECTED row's `source` says
+  where it came from. **`["default"]` means no environment identified**: neither a declared
+  value nor a name pattern was found. It is not an environment name. Generate derives the
+  Terraform `environment` variable from this row (`generate-artifacts-infra.md` § Step 2):
+  exactly one value other than `default` is used as is; otherwise one consistent value the
+  source declares; otherwise `production`.
 - **`global.user_geography` defaults to `single-region`** when Q-A1 maps one Azure region
   (PROPOSED, correctable). Design reads it for CloudFront / Route 53 (`networking.md` §2.3)
   and Q-D1's Catastrophic branch uses it before writing `data.availability: "multi-region"`.

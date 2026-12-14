@@ -83,12 +83,32 @@ row.
 
 ### Q-A2 — Environment scope
 
-**Disposition:** DETECTED from the resource groups and name patterns present.
-**Default:** every environment found.
+**Disposition:** DETECTED from what the source declares, else from the resource groups and
+name patterns present.
+**Default:** every environment found; `["default"]` when none is identified.
 
-Under an obfuscated RDfA report the `prod_` / `nonprod_` prefixes give this directly. From
-Terraform it is a name-pattern heuristic (`-dev`, `-prod`, `d-`, `t-`, `s-`), so treat it as
-a strong hint and show what was inferred rather than asserting it.
+Resolve the value in this order and stop at the first step that yields one:
+
+1. **A declared environment value takes precedence over the name-pattern heuristic.** A
+   declared value is a `variable "environment"` or `variable "env"` default, that same key's
+   value in the source's `*.tfvars` / `*.tfvars.json`, or a literal `environment` / `env`
+   tag or label on the source resources. It counts only when the source declares one
+   consistent value throughout; values that disagree are not a declared value, so fall
+   through to step 2 and name the conflict in `source`. From a tfvars file read only that
+   one key and nothing else in it: Discover's secret rule (`discover-iac.md` § Step 5
+   "Never emit a secret") still applies, and no other tfvars value is read or recorded.
+   Record `value: ["<declared>"]`, `disposition: "DETECTED"`, and a `source` naming where it
+   came from, e.g. `variable "environment" default "prod" in variables.tf`.
+2. **Name patterns are the fallback.** Under an obfuscated RDfA report the `prod_` /
+   `nonprod_` prefixes give this directly. From Terraform it is a name-pattern heuristic
+   (`-dev`, `-prod`, `d-`, `t-`, `s-`) over resource groups and names, so treat it as a strong
+   hint and show what was inferred rather than asserting it. Record every environment found,
+   `disposition: "DETECTED"`, with a `source` naming the names that matched.
+3. **Neither yields anything:** record `value: ["default"]`, `default: ["default"]`,
+   `disposition: "DETECTED"`, with a `source` saying no declared value and no name pattern
+   was found. `["default"]` means *no environment identified*. It is the one token for that
+   case, not an environment name; Generate does not use it as one
+   (`generate-artifacts-infra.md` § Step 2).
 
 ### Q-A3 — Migration window
 
@@ -120,7 +140,8 @@ absent from the report, which is worth stating rather than leaving the reader to
 "global": {
   "target_region":     { "disposition": "DETECTED", "value": "eu-west-1", "default": "eu-west-1" },
   "user_geography":    { "disposition": "PROPOSED", "value": "single-region", "default": "single-region" },
-  "environment_scope": { "disposition": "DETECTED", "value": ["prod"],   "default": ["prod"] },
+  "environment_scope": { "disposition": "DETECTED", "value": ["prod"],   "default": ["prod"],
+                         "source": "variable \"environment\" default \"prod\" in variables.tf" },
   "migration_window":  { "disposition": "PROPOSED", "value": null,       "default": null }
 },
 "design_constraints": {
@@ -146,6 +167,7 @@ in the ordinary case, exactly as before this restructure.
 | --------------------- | ------------------------------------------------------------------------------------------------ |
 | `target_region`       | Design's region selection; every downstream cost figure                                          |
 | `user_geography`      | Design's CDN / Route 53 strategy (`networking.md` §2.3), and Q-D1's Catastrophic → Aurora Global |
+| `environment_scope`   | Generate's `environment` variable default (`generate-artifacts-infra.md` § Step 2)               |
 | `compliance`          | Estimate complexity + hard-trigger 1; Design catalog/region gate; Generate hardening posture     |
 | `cost_optimization`   | Estimate's aggressiveness slider (`rightsizing-thresholds.json`)                                 |
 | `azure_monthly_spend` | Estimate's migrate-vs-stay comparison                                                            |
