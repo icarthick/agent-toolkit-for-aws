@@ -53,6 +53,26 @@ def test_generate_step2_names_where_the_value_came_from_and_never_invents() -> N
     assert "Never invent a value" in step2
 
 
+def test_source_with_no_declared_environment_resolves_to_production() -> None:
+    # A source with no declared value and no matching name pattern: Q-A2 records
+    # `["default"]`, Step 2's first rule skips `default`, its second rule finds nothing
+    # declared, so the third rule gives `production` and the comment says why.
+    qa2 = _section(_read(CLARIFY_GLOBAL), "### Q-A2", "### Q-A3")
+    assert '`value: ["default"]`' in qa2
+    assert "*no environment identified*" in qa2
+
+    step2 = _step2(_read(GENERATE_INFRA))
+    assert "other than `default`" in step2
+    declared = step2.index("one consistent environment value the discovered source declares")
+    fallback = step2.index("otherwise `production`")
+    assert declared < fallback
+    assert "no environment identified; defaulted to production" in step2
+
+    defaults = _section(_read(SCHEMA), "## Non-obvious defaults", "## Status")
+    assert '`["default"]` means no environment identified' in defaults
+    assert "`production`" in defaults
+
+
 def test_generate_inputs_point_at_environment_scope() -> None:
     inputs = _section(_read(GENERATE_INFRA), "## Inputs", "## Output structure")
     assert "`global.environment_scope`" in inputs
