@@ -7,7 +7,7 @@ title: "Meet three women who make startup journeys smoother"
 
 _Meet three AWS Solutions Architects guiding entrepreneurs toward growth._
 
-[Learn](/startups/learn) > Meet three women who make startup journeys smoother
+[Learn](https://aws.amazon.com/startups/learn) > Meet three women who make startup journeys smoother
 
 ---
 

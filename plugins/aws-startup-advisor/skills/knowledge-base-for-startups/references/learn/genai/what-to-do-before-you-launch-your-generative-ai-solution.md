@@ -15,15 +15,15 @@ Learn the key considerations before launching your generative AI solution on AWS
 
 ## Related resources
 
-### [How to take a generative AI proof of concept to production](/startups/learn/how-to-take-a-gen-ai-proof-of-concept-to-production)
+### [How to take a generative AI proof of concept to production](https://aws.amazon.com/startups/learn/how-to-take-a-gen-ai-proof-of-concept-to-production)
 
 Learn the steps to build a generative AI proof of concept and safely deploy it into production, featuring startup Loka.
 
-### [Marketing tips for B2B SaaS startups](/startups/learn/marketing-tips-for-b2b-saas-startups)
+### [Marketing tips for B2B SaaS startups](https://aws.amazon.com/startups/learn/marketing-tips-for-b2b-saas-startups)
 
 Learn how to co-market your B2B SaaS Startup with large enterprises in this episode of AWS OnAir Startup!
 
-### [Securing and scaling multi-tenant applications](/startups/learn/securing-and-scaling-multi-tenant-applications)
+### [Securing and scaling multi-tenant applications](https://aws.amazon.com/startups/learn/securing-and-scaling-multi-tenant-applications)
 
 In this episode of AWS OnAir Startup, you'll learn how you can re-architect your SaaS application to scale, without compromising security.
 

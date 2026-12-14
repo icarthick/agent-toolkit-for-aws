@@ -41,7 +41,7 @@ Download the infographic in your preferred language:
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
-- [Generative AI Articles](/startups/learn/generative-ai) - More generative AI resources for startups
-- [AWS Credits](/startups/credits) - Get AWS credits for your startup
-- [Programs](/startups/programs) - AWS Startup programs and accelerators
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - More generative AI resources for startups
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Get AWS credits for your startup
+- [Programs](https://aws.amazon.com/startups/programs) - AWS Startup programs and accelerators

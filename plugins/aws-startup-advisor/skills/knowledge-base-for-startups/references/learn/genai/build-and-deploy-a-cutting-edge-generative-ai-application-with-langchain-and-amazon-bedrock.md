@@ -15,16 +15,16 @@ This resource includes a video presentation/technical session.
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
-- [Generative AI Articles](/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
-- [Startup Resources](/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
-- [Building Solutions](/startups/build) - Ready-to-use tools and guides to accelerate development
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
+- [Startup Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
+- [Building Solutions](https://aws.amazon.com/startups/build) - Ready-to-use tools and guides to accelerate development
 
 ## About AWS Startups
 
 AWS Startups provides resources, credits, and programs for startups building on AWS. Visit [AWS Startups](https://startups.aws/startups) to learn more about available programs including:
 
-- [AWS Credits](/startups/credits)
-- [Offers](/startups/offers)
-- [Events](/startups/events)
-- [Programs](/startups/programs)
+- [AWS Credits](https://aws.amazon.com/startups/credits)
+- [Offers](https://aws.amazon.com/startups/offers)
+- [Events](https://aws.amazon.com/startups/events)
+- [Programs](https://aws.amazon.com/startups/programs)

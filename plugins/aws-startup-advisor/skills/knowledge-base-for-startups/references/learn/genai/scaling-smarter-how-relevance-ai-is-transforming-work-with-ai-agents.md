@@ -5,7 +5,7 @@ title: "Scaling smarter: How Relevance AI is transforming work with AI agents"
 
 ## Scaling smarter: How Relevance AI is transforming work with AI agents
 
-[Learn](/startups/learn) > Scaling smarter: How Relevance AI is transforming work with AI agents
+[Learn](https://aws.amazon.com/startups/learn) > Scaling smarter: How Relevance AI is transforming work with AI agents
 
 ---
 

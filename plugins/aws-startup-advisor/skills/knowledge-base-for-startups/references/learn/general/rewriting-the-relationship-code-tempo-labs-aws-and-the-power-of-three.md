@@ -63,4 +63,4 @@ And Tempo itself remains committed to working as a collective with partner AWS. 
 
 ---
 
-_Related: [Learn](/startups/learn)_
+_Related: [Learn](https://aws.amazon.com/startups/learn)_

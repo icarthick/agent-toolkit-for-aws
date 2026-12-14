@@ -69,4 +69,4 @@ Hannah Wall is the Head of Startups Content Marketing. She has 15+ years of expe
 
 ---
 
-_Source: [AWS Startups - Learn](/startups/learn)_
+_Source: [AWS Startups - Learn](https://aws.amazon.com/startups/learn)_

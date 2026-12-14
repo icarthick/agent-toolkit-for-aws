@@ -148,6 +148,6 @@ Check out [AWS Community – Generative AI](https://community.aws/generative-ai)
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
-- [Generative AI Articles](/startups/learn/generative-ai) - More generative AI resources for startups
-- [Technical Resources](/startups/learn/technical-resources) - Technical guides and learning resources
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - More generative AI resources for startups
+- [Technical Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides and learning resources

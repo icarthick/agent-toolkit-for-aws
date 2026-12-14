@@ -5,7 +5,7 @@ title: "Arcee AI Accelerates Innovation with AWS and NVIDIA"
 
 ## Arcee AI Accelerates Innovation with AWS and NVIDIA
 
-_Source: [AWS Startups](/startups/learn/arcee-ai-accelerates-innovation-with-aws-and-nvidia)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn/arcee-ai-accelerates-innovation-with-aws-and-nvidia)_
 
 ---
 

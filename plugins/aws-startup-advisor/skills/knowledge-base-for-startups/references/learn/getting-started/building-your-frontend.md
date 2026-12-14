@@ -23,14 +23,14 @@ Front-end development is the face of your product: the first impression that can
 
 A deep understanding of your customers is the foundation for building a sustainable and profitable model. By understanding their world, addressing their needs, and staying agile, you're setting your startup up for extraordinary success.
 
-[Explore lessons](/startups/learn/understanding-your-customers)
+[Explore lessons](https://aws.amazon.com/startups/learn/understanding-your-customers)
 
 ### Week 2: Building your backend
 
 A robust backend is the backbone of any successful application. This introduction sets the stage for understanding the critical elements of backend architecture. You'll learn why strategic planning is essential and discover the diverse compute options available on AWS.
 
-[Explore lessons](/startups/learn/building-your-backend)
+[Explore lessons](https://aws.amazon.com/startups/learn/building-your-backend)
 
 ---
 
-[View all learning paths](/startups/learn/paths)
+[View all learning paths](https://aws.amazon.com/startups/learn/paths)

@@ -5,7 +5,7 @@ title: "Choosing the Right Architecture"
 
 ## Choosing the Right Architecture
 
-**Breadcrumb**: [Learn](/startups/learn) > Choosing the right architecture
+**Breadcrumb**: [Learn](https://aws.amazon.com/startups/learn) > Choosing the right architecture
 
 ---
 

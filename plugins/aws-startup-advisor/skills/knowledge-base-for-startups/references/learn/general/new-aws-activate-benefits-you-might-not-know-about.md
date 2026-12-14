@@ -7,7 +7,7 @@ title: "AWS Activate Benefits You Might Not Know About"
 
 Drawing from nearly two decades of experience with over 350,000 startups, AWS Activate provides what founders need at every stage of growth.
 
-When startups join [AWS Activate](https://aws.amazon.com/activate/activate-landing/), they unlock a world of dedicated benefits. Qualifying startups can apply for up to $100,000 in [AWS Activate Credits](/startups/credits) to offset costs of more than 200 eligible AWS services, including third-party models on [Amazon Bedrock](https://aws.amazon.com/bedrock/).
+When startups join [AWS Activate](https://aws.amazon.com/activate/activate-landing/), they unlock a world of dedicated benefits. Qualifying startups can apply for up to $100,000 in [AWS Activate Credits](https://aws.amazon.com/startups/credits) to offset costs of more than 200 eligible AWS services, including third-party models on [Amazon Bedrock](https://aws.amazon.com/bedrock/).
 
 Beyond credits, AWS Activate offers networking opportunities, expert support, specialized programs, and exclusive discounts. By creating an AWS Builder ID, founders gain access to additional AWS tools that help them build and scale efficiently.
 
@@ -15,7 +15,7 @@ Read on to discover the full spectrum of AWS Activate benefits that can help opt
 
 ## Connect through Startup Showcase
 
-Networking is intrinsic to getting a startup off the ground, and Activate is here to help you make the connections you need to grow and succeed. We created [Startup Showcase](/startups/showcase) as a directory for you to share your products, amplify your reach, connect with peers, and catch the attention of investors.
+Networking is intrinsic to getting a startup off the ground, and Activate is here to help you make the connections you need to grow and succeed. We created [Startup Showcase](https://aws.amazon.com/startups/showcase) as a directory for you to share your products, amplify your reach, connect with peers, and catch the attention of investors.
 
 "It's solving two different needs," says Rashmit Ritam Das, Senior Manager of Product Management within the AWS Activate team. "One is investor connections, two is awareness."
 
@@ -31,7 +31,7 @@ For development assistance, [Amazon Q Developer](https://aws.amazon.com/q/develo
 
 ## Build with Pre-Built Templates
 
-It's not always necessary—or smart—to start from scratch. Our expert solution architects know this well; they created an array of complementary [AWS implementation guides and templates](/startups/build) for nontechnical founders and technical builders looking to get their ideas off the ground. These templates are available to you for free the moment you join Activate.
+It's not always necessary—or smart—to start from scratch. Our expert solution architects know this well; they created an array of complementary [AWS implementation guides and templates](https://aws.amazon.com/startups/build) for nontechnical founders and technical builders looking to get their ideas off the ground. These templates are available to you for free the moment you join Activate.
 
 "Previously, it would have taken you one week or two weeks to research everything and figure out what to build," says Rashmit. "But now you can just use one given template on the site and deploy a mobile app within a few hours."
 
@@ -41,9 +41,9 @@ These cloud templates and integration guides can be invaluable when building you
 
 As an AWS Activate member, you can explore various programs designed to support founders at any stage. Whether you prefer **multi-week immersive tracks** or **focused short-term sessions**, AWS Startups provides flexible pathways to help you refine your business strategy, enhance your technical skills, and reach your next milestone.
 
-[AWS Lofts](/startups/programs#Lofts) offer **physical spaces** in startup hubs where developers and builders can learn, collaborate, and innovate. These locations provide hands-on experience with AWS services while facilitating connections with experts, investors, and industry leaders. By learning alongside other entrepreneurs, you gain fresh perspectives on market fit, sales enablement, and scaling on AWS.
+[AWS Lofts](https://aws.amazon.com/startups/programs#Lofts) offer **physical spaces** in startup hubs where developers and builders can learn, collaborate, and innovate. These locations provide hands-on experience with AWS services while facilitating connections with experts, investors, and industry leaders. By learning alongside other entrepreneurs, you gain fresh perspectives on market fit, sales enablement, and scaling on AWS.
 
-Wherever your startup is located—and whatever its growth stage—there's a program to match your goals. [Explore AWS Startups Programs](/startups/programs) to find the right fit for you.
+Wherever your startup is located—and whatever its growth stage—there's a program to match your goals. [Explore AWS Startups Programs](https://aws.amazon.com/startups/programs) to find the right fit for you.
 
 ## Participate in Startup Events
 
@@ -55,15 +55,15 @@ Whether you're a new founder craving foundational knowledge or an established st
 
 ## Learn with Dedicated Resources
 
-AWS Activate provides comprehensive **learning materials** to help you ideate, build, grow, and scale your startup. Through [Learn](/startups/learn), you'll find technical guides and training paths tailored for startups at every stage.
+AWS Activate provides comprehensive **learning materials** to help you ideate, build, grow, and scale your startup. Through [Learn](https://aws.amazon.com/startups/learn), you'll find technical guides and training paths tailored for startups at every stage.
 
-Learn best practices for building your MVP, optimizing cloud costs, and architecting for scale. Explore real-world examples through [customer success stories](/startups/learn/featured-customers) that showcase how other startups have grown with AWS.
+Learn best practices for building your MVP, optimizing cloud costs, and architecting for scale. Explore real-world examples through [customer success stories](https://aws.amazon.com/startups/learn/featured-customers) that showcase how other startups have grown with AWS.
 
 Exclusive AWS-made content is added regularly, offering the latest **startup strategies**, use cases, and success stories, helping you to build efficiently and avoid common pitfalls. Whether you're just starting out or you're ready to scale, these self-paced resources provide the knowledge you need to build and expand your startup on AWS.
 
 ## Save with Exclusive Offers
 
-[AWS Activate Offers](/startups/offers) are exclusive savings available only to AWS Activate members. You can **unlock free trials**, **discounted subscriptions**, and more through our global network of startup-friendly partners. This means real cost savings on everyday tools like Slack, Notion, MongoDB, and other must-have software.
+[AWS Activate Offers](https://aws.amazon.com/startups/offers) are exclusive savings available only to AWS Activate members. You can **unlock free trials**, **discounted subscriptions**, and more through our global network of startup-friendly partners. This means real cost savings on everyday tools like Slack, Notion, MongoDB, and other must-have software.
 
 These **discounts** don't just minimize monthly expenses; they also streamline your workflow with powerful integrations and proven resources. By taking advantage of **Activate Offers**, you'll free up crucial runway and accelerate your path to market—whether you're an early-stage venture or already scaling across multiple regions.
 
@@ -75,11 +75,11 @@ As you explore the community and make headway on your MVP, you'll see that Activ
 
 "We support bootstrap startups and startups who have some funding from our partner VCs and partner fee funding," says Rashmit. "As your startup grows, we provide more and more benefits to you."
 
-Ready to get started? [Create your AWS Activate account today](/startups/login).
+Ready to get started? [Create your AWS Activate account today](https://aws.amazon.com/startups/login).
 
 ---
 
 ## Related Resources
 
-- [Everything you need to know about AWS Activate Credits](/startups/learn/everything-you-need-to-know-about-aws-activate-credits)
-- [Applying for AWS Activate Credits: A step-by-step guide](/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide)
+- [Everything you need to know about AWS Activate Credits](https://aws.amazon.com/startups/learn/everything-you-need-to-know-about-aws-activate-credits)
+- [Applying for AWS Activate Credits: A step-by-step guide](https://aws.amazon.com/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide)

@@ -21,4 +21,4 @@ See how HubbleIQ is democratizing tech support and building secure, scalable gen
 
 **Category:** Featured Startups
 
-**Source:** [AWS Startups - Learn](/startups/learn)
+**Source:** [AWS Startups - Learn](https://aws.amazon.com/startups/learn)

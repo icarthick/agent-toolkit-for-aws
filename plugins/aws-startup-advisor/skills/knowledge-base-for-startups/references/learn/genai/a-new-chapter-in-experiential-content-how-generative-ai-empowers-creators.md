@@ -5,7 +5,7 @@ title: "A new chapter in experiential content: how generative AI empowers creato
 
 ## A new chapter in experiential content: how generative AI empowers creators
 
-> [Learn](/startups/learn) > A new chapter in experiential content: how generative AI empowers creators
+> [Learn](https://aws.amazon.com/startups/learn) > A new chapter in experiential content: how generative AI empowers creators
 
 ## Overview
 

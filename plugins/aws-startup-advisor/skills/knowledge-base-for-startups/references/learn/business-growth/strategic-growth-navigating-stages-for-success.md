@@ -17,7 +17,7 @@ Get ready for success by understanding the different stages of growth. Create a 
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
 
 ---
 

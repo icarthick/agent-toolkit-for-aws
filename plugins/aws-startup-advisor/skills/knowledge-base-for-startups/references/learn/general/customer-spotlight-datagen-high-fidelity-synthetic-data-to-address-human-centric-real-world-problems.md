@@ -35,4 +35,4 @@ The AWS Startups Content Marketing Team collaborates with startups of all sizes 
 
 ---
 
-_Source: [AWS Startups](/startups/learn/customer-spotlight-datagen-high-fidelity-synthetic-data-to-address-human-centric-real-world-problems)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn/customer-spotlight-datagen-high-fidelity-synthetic-data-to-address-human-centric-real-world-problems)_

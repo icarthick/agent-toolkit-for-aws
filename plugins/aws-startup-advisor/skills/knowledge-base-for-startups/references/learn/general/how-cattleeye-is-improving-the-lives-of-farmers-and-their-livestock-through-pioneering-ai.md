@@ -51,7 +51,7 @@ The one thing Terry and Adam were clear about from the very start was that Cattl
 
 This was the core reason they chose AWS as their cloud partner, as they knew them to be at the cutting edge of AI, and what they needed was a partner who could help them continually outperform and outlearn the competition. Terry adds, "Because AWS gives us access to a large web of AI specialists, we've got to learn from, and work with, really great solution architects that have been amazing all the way."
 
-As a member of [AWS Activate](/startups/credits)—an AWS program that continues to provide more than $6 billion in credits to help startups experiment on the AWS cloud with little-to-no upfront cost—they received AWS credits enabling them to test new features and services, work out architecture, and gain access to like-minded partners and solution architects.
+As a member of [AWS Activate](https://aws.amazon.com/startups/credits)—an AWS program that continues to provide more than $6 billion in credits to help startups experiment on the AWS cloud with little-to-no upfront cost—they received AWS credits enabling them to test new features and services, work out architecture, and gain access to like-minded partners and solution architects.
 
 Terry states, "Right from the start, AWS formed a big part of our mission." Through the AWS founders network, CattleEye joined a community of emerging startups—"startups that know there's potential funding available because they're making a positive impact, and who know they're eventually likely to get bought over because big companies have the problems they are solving."
 

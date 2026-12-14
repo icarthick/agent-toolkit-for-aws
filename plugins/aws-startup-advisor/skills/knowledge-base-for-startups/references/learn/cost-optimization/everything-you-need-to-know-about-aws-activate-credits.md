@@ -130,7 +130,7 @@ For more information regarding eligible and ineligible services, please visit th
 
 ## Apply now
 
-Innovation isn't far out of reach with AWS Activate. Once you are an AWS Activate member, you can apply for AWS Activate Credits by [going to the AWS Startups website](https://aws.amazon.com/startups/credits). If you need further help with your application, [check out this step-by-step guide](/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide). For even more answers about credits, please see the [frequently asked questions about AWS Activate Credits here](https://aws.amazon.com/startups/faq#AWS%20Activate%20Credits).
+Innovation isn't far out of reach with AWS Activate. Once you are an AWS Activate member, you can apply for AWS Activate Credits by [going to the AWS Startups website](https://aws.amazon.com/startups/credits). If you need further help with your application, [check out this step-by-step guide](https://aws.amazon.com/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide). For even more answers about credits, please see the [frequently asked questions about AWS Activate Credits here](https://aws.amazon.com/startups/faq#AWS%20Activate%20Credits).
 
 _All AWS Credits are subject to the [AWS Promotional Credit Terms & Conditions](https://aws.amazon.com/awscredits/)_
 
@@ -138,8 +138,8 @@ _All AWS Credits are subject to the [AWS Promotional Credit Terms & Conditions](
 
 ## Related resources
 
-- [Applying for AWS Activate Credits: A step-by-step guide](/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide) - Step by step instructions on how to submit an application for AWS credits
-- [AWS Activate benefits you might not know about](/startups/learn/new-aws-activate-benefits-you-might-not-know-about) - A guide to the lesser known AWS Activate benefits that can help your startup be more efficient in both cost and operations.
+- [Applying for AWS Activate Credits: A step-by-step guide](https://aws.amazon.com/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide) - Step by step instructions on how to submit an application for AWS credits
+- [AWS Activate benefits you might not know about](https://aws.amazon.com/startups/learn/new-aws-activate-benefits-you-might-not-know-about) - A guide to the lesser known AWS Activate benefits that can help your startup be more efficient in both cost and operations.
 
 ---
 

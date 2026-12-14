@@ -49,4 +49,4 @@ Working with AWS has helped Ramp to further its mission and innovate at speed. R
 
 ---
 
-_Related: [Learn](/startups/learn) | [AWS Startups Home](/startups)_
+_Related: [Learn](https://aws.amazon.com/startups/learn) | [AWS Startups Home](/startups)_

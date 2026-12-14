@@ -27,7 +27,7 @@ To guide you toward success, we've developed seven strategic steps for an effect
 
 ## Focus on your Better Together story
 
-Your Better Together story is the cornerstone of your AWS partnership, capturing your unique value proposition that emerges when your solution offering is combined with AWS. Created during your [APN onboarding](/startups/learn/join-the-aws-partner-network-a-step-by-step-guide-for-startups), this narrative demonstrates how your joint offering addresses customer challenges.
+Your Better Together story is the cornerstone of your AWS partnership, capturing your unique value proposition that emerges when your solution offering is combined with AWS. Created during your [APN onboarding](https://aws.amazon.com/startups/learn/join-the-aws-partner-network-a-step-by-step-guide-for-startups), this narrative demonstrates how your joint offering addresses customer challenges.
 
 To craft a compelling Better Together story, start with your initial mission statement. Reflect on these essential questions:
 

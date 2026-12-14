@@ -33,19 +33,19 @@ title: "Week 5: Building Scalable Distributed Architecture"
 
 ## Related Learning Paths
 
-- [Week 4: Managing customer interactions](/startups/learn/managing-customer-interactions) - Growth is great, but it shouldn't come at the cost of customer experience. Discover how to expand your reach without losing that personal touch.
+- [Week 4: Managing customer interactions](https://aws.amazon.com/startups/learn/managing-customer-interactions) - Growth is great, but it shouldn't come at the cost of customer experience. Discover how to expand your reach without losing that personal touch.
 
-- [Week 6: Choosing the right database](/startups/learn/choosing-the-right-database) - Choosing the right database is like picking the perfect car – it's a journey that requires careful consideration. In this session, we'll navigate the complexities of modern databases, exploring how they've evolved and the essential factors to consider when selecting the ideal data store for your startup.
+- [Week 6: Choosing the right database](https://aws.amazon.com/startups/learn/choosing-the-right-database) - Choosing the right database is like picking the perfect car – it's a journey that requires careful consideration. In this session, we'll navigate the complexities of modern databases, exploring how they've evolved and the essential factors to consider when selecting the ideal data store for your startup.
 
 ---
 
 ## Additional Resources
 
-- [View all learning paths](/startups/learn/paths)
+- [View all learning paths](https://aws.amazon.com/startups/learn/paths)
 - [AWS Startups Home](/startups)
-- [AWS Credits](/startups/credits)
-- [Offers](/startups/offers)
-- [Events](/startups/events)
-- [Prompts](/startups/prompt-library)
-- [Programs](/startups/programs)
-- [Contact Us](/startups/contact-us)
+- [AWS Credits](https://aws.amazon.com/startups/credits)
+- [Offers](https://aws.amazon.com/startups/offers)
+- [Events](https://aws.amazon.com/startups/events)
+- [Prompts](https://aws.amazon.com/startups/prompt-library)
+- [Programs](https://aws.amazon.com/startups/programs)
+- [Contact Us](https://aws.amazon.com/startups/contact-us)

@@ -81,4 +81,4 @@ This solution provides secure, scalable, and trackable data transfer for Amazon 
 
 ---
 
-_Source: [AWS Startups](/startups/learn)_
+_Source: [AWS Startups](https://aws.amazon.com/startups/learn)_

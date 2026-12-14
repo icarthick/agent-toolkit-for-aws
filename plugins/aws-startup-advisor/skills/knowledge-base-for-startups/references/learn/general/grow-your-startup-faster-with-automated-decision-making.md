@@ -24,7 +24,7 @@ Let's explore how automated decision-making can help your startup **move faster*
 
 Take a SaaS startup that offers live demo requests. Its sales team needs to prioritize its leads to be more profitable. With automated decision-making, the company implements lead scoring using predefined criteria like demographic information, engagement history, and purchase intent. This saves the team's time by prioritizing for them and increases revenue by offering demos to people who are genuinely interested in their product and more inclined to buy.
 
-Automated decisions rely on a set of constraints, including business rules, that guide the decision-making tool's interpretation of data. While basic decision-making tools may be based on if/then logic—for example, choosing from a limited set of possible decisions based on which data conditions are met—many automated decision-making (ADM) solutions now use algorithms, machine learning, and [AI](/startups/generative-ai/) to automate complex decisions that have typically required human intervention.
+Automated decisions rely on a set of constraints, including business rules, that guide the decision-making tool's interpretation of data. While basic decision-making tools may be based on if/then logic—for example, choosing from a limited set of possible decisions based on which data conditions are met—many automated decision-making (ADM) solutions now use algorithms, machine learning, and [AI](https://aws.amazon.com/startups/generative-ai/) to automate complex decisions that have typically required human intervention.
 
 When properly implemented, ADM can accelerate productivity and efficiency by instantly making decisions which then trigger subsequent actions or decisions. Startups can use this technology to fast-track operations and strategic oversight as those organizations race toward growth and profitability.
 
@@ -77,7 +77,7 @@ As we have learned, ADM can remove constraints that block progress for early-sta
 
 ### How can AI-driven analytics transform financial decision-making?
 
-Automated decision-making can account for a [wide range of data points](/startups/data/) and unknown variables—including operational expenses, forecasted growth, and the cost-efficiency of different process changes—to help startup leaders steer the organization toward higher profit margins, stronger returns on investment, and better overall financial health.
+Automated decision-making can account for a [wide range of data points](https://aws.amazon.com/startups/data/) and unknown variables—including operational expenses, forecasted growth, and the cost-efficiency of different process changes—to help startup leaders steer the organization toward higher profit margins, stronger returns on investment, and better overall financial health.
 
 ### Should we add ADM to our tech stack?
 
@@ -105,7 +105,7 @@ Remember, the goal isn't to replace human judgment but to enhance it. By automat
 
 **Ready to begin?** Start by logging your team's decisions for the next week, noting how much time each takes and how repetitive it might be. This simple audit will reveal your most significant opportunities for impactful automation, helping you build a more efficient and scalable operation.
 
-**Want to see how ADM can work for your startup?** Check out our practical templates and case studies to learn how other founders have automated their workflows. Explore our implementation guides, pre-built templates, and other resources to accelerate and sustain growth for your startup. [Discover more here](/startups/build).
+**Want to see how ADM can work for your startup?** Check out our practical templates and case studies to learn how other founders have automated their workflows. Explore our implementation guides, pre-built templates, and other resources to accelerate and sustain growth for your startup. [Discover more here](https://aws.amazon.com/startups/build).
 
 ---
 

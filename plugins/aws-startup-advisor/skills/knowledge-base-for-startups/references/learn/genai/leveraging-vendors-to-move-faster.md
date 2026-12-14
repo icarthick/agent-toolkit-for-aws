@@ -29,10 +29,10 @@ Master the art of software procurement and watch your startup soar. We'll dive i
 
 ## Related Learning Paths
 
-### [Week 8: Getting Started with Gen AI](/startups/learn/getting-started-with-gen-ai)
+### [Week 8: Getting Started with Gen AI](https://aws.amazon.com/startups/learn/getting-started-with-gen-ai)
 
 Embark on an exploration of Generative AI, starting with a comprehensive overview of its diverse applications. This session lays the groundwork by detailing the basics of AI and machine learning, emphasizing the revolutionary impact of Generative AI for businesses.
 
-### [Week 10: Innovating Iteratively Post Launch](/startups/learn/innovating-iteravely-post-launch)
+### [Week 10: Innovating Iteratively Post Launch](https://aws.amazon.com/startups/learn/innovating-iteravely-post-launch)
 
 Kick off your exploration of post-launch innovation with an overview of the challenges and strategies for continuous experimentation. This session emphasizes the importance of gathering and prioritizing customer feedback to guide iterative development.

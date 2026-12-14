@@ -75,9 +75,9 @@ As the Meeting.ai team continues to evolve their product, AWS is helping to ensu
 
 ## Related resources
 
-- [How Proto is bringing cutting-edge avatars to life with Amazon Bedrock](/startups/learn/how-proto-is-bringing-cutting-edge-avatars-to-life-with-amazon-bedrock)
-- [Leonardo AI drives tech evolution using generative AI on AWS](/startups/learn/leonardo-ai-drives-tech-evolution-using-generative-ai-on-aws)
-- [Boosted.ai's generative AI portfolio manager surfaces near-instant finance insights with AWS](/startups/learn/boosted-ais-generative-ai-portfolio-manager-surfaces-near-instant-finance-insights-with-aws)
+- [How Proto is bringing cutting-edge avatars to life with Amazon Bedrock](https://aws.amazon.com/startups/learn/how-proto-is-bringing-cutting-edge-avatars-to-life-with-amazon-bedrock)
+- [Leonardo AI drives tech evolution using generative AI on AWS](https://aws.amazon.com/startups/learn/leonardo-ai-drives-tech-evolution-using-generative-ai-on-aws)
+- [Boosted.ai's generative AI portfolio manager surfaces near-instant finance insights with AWS](https://aws.amazon.com/startups/learn/boosted-ais-generative-ai-portfolio-manager-surfaces-near-instant-finance-insights-with-aws)
 
 ---
 

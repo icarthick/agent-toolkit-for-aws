@@ -5,11 +5,11 @@ title: "CareCoPilot founder Alyse Dunn wins big after AWS Impact Accelerator"
 
 ## CareCoPilot founder Alyse Dunn wins big after AWS Impact Accelerator
 
-_To celebrate Black History Month, AWS Startups is featuring posts throughout February highlighting the contributions of Black builders and leaders in tech. Above all, these individuals inspire, empower, and encourage others—especially those historically underrepresented in tech—to [prove what's possible](/startups/prove-whats-possible/)._
+_To celebrate Black History Month, AWS Startups is featuring posts throughout February highlighting the contributions of Black builders and leaders in tech. Above all, these individuals inspire, empower, and encourage others—especially those historically underrepresented in tech—to [prove what's possible](https://aws.amazon.com/startups/prove-whats-possible/)._
 
 Just before Thanksgiving in 2014, [CareCoPilot](https://carecopilot.co/) founder Alyse Dunn knew she had to make a change. She and her sister had spent the past two years managing their father's care as he dealt with multiple sclerosis. Then, shortly before his death, their mother received an Alzheimer's diagnosis.
 
-"I knew I needed a job that could provide me with more money and more flexibility to take care of her," Alyse recently told [AWS Startups](/startups/). "I didn't have the resources that I needed to take care of my dad in the way that I wanted, so I made this drastic career change to avoid that mistake with my mom."
+"I knew I needed a job that could provide me with more money and more flexibility to take care of her," Alyse recently told [AWS Startups](https://aws.amazon.com/startups/). "I didn't have the resources that I needed to take care of my dad in the way that I wanted, so I made this drastic career change to avoid that mistake with my mom."
 
 ## Coding for caregiving
 
@@ -27,7 +27,7 @@ Additionally, the app allows caregivers to join a rewards program that they can 
 
 Alyse funded her early days by quitting her job at Venmo and cashing out her stock options. Just two hours after quitting, she got a call that she'd been accepted to her first accelerator. It came with a $25,000 check, but in the weeks that followed the program, she still wasn't raising as much as she'd hoped.
 
-She was staring down a precarious financial situation when lightning struck the second time—a call from Denise Quashie at AWS Startups, inviting her to join the inaugural [AWS Impact Accelerator for Black Founders](/startups/programs#Accelerators).
+She was staring down a precarious financial situation when lightning struck the second time—a call from Denise Quashie at AWS Startups, inviting her to join the inaugural [AWS Impact Accelerator for Black Founders](https://aws.amazon.com/startups/programs#Accelerators).
 
 "It was really and truly an answer to my prayers," says Alyse. "I would literally not be here today, helping families go through this, if AWS had not stepped in."
 

@@ -11,11 +11,11 @@ Learn the steps to build a generative AI proof of concept and safely deploy it i
 
 ## Related resources
 
-- [Marketing tips for B2B SaaS startups](/startups/learn/marketing-tips-for-b2b-saas-startups) - Learn how to co-market your B2B SaaS Startup with large enterprises in this episode of AWS OnAir Startup!
+- [Marketing tips for B2B SaaS startups](https://aws.amazon.com/startups/learn/marketing-tips-for-b2b-saas-startups) - Learn how to co-market your B2B SaaS Startup with large enterprises in this episode of AWS OnAir Startup!
 
-- [Securing and scaling multi-tenant applications](/startups/learn/securing-and-scaling-multi-tenant-applications) - In this episode of AWS OnAir Startup, you'll learn how you can re-architect your SaaS application to scale, without compromising security.
+- [Securing and scaling multi-tenant applications](https://aws.amazon.com/startups/learn/securing-and-scaling-multi-tenant-applications) - In this episode of AWS OnAir Startup, you'll learn how you can re-architect your SaaS application to scale, without compromising security.
 
-- [What to do before you launch your generative AI solution](/startups/learn/what-to-do-before-you-launch-your-generative-ai-solution) - Learn the key considerations and decisions you should make before launching your generative AI proof of concept on AWS.
+- [What to do before you launch your generative AI solution](https://aws.amazon.com/startups/learn/what-to-do-before-you-launch-your-generative-ai-solution) - Learn the key considerations and decisions you should make before launching your generative AI proof of concept on AWS.
 
 ## About the Author
 

@@ -15,7 +15,7 @@ Manage and optimize your AWS costs. Explore strategies, tools, and practices to 
 
 ## Related Resources
 
-- [Learn](/startups/learn) - AWS Startups learning resources
-- [Build](/startups/build) - Building solutions on AWS
-- [AWS Credits](/startups/credits) - Information about AWS credits for startups
-- [Programs](/startups/programs) - AWS startup programs including Accelerators, Lofts, and Spotlights
+- [Learn](https://aws.amazon.com/startups/learn) - AWS Startups learning resources
+- [Build](https://aws.amazon.com/startups/build) - Building solutions on AWS
+- [AWS Credits](https://aws.amazon.com/startups/credits) - Information about AWS credits for startups
+- [Programs](https://aws.amazon.com/startups/programs) - AWS startup programs including Accelerators, Lofts, and Spotlights

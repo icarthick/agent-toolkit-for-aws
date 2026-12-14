@@ -17,7 +17,7 @@ This page primarily contains a **video resource** hosted on the AWS Startups sit
 
 ### Navigation Path
 
-- [Learn](/startups/learn) > How to build a simple web app using AWS
+- [Learn](https://aws.amazon.com/startups/learn) > How to build a simple web app using AWS
 
 ---
 
@@ -25,11 +25,11 @@ This page primarily contains a **video resource** hosted on the AWS Startups sit
 
 The AWS Startups site offers additional resources in the following categories:
 
-- [Generative AI Articles](/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
-- [Startup Resources](/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
-- [Building Solutions](/startups/build) - Ready-to-use tools and guides to accelerate development
-- [Customer Stories](/startups/learn/featured-customers) - Startup success stories from AWS customers
-- [Business Guidance](/startups/learn/business-guidance) - Expert strategies to propel your startup forward
+- [Generative AI Articles](https://aws.amazon.com/startups/learn/generative-ai) - Generative AI resources, use cases, and support for startups
+- [Startup Resources](https://aws.amazon.com/startups/learn/technical-resources) - Technical guides, learning resources, and strategies for startup growth
+- [Building Solutions](https://aws.amazon.com/startups/build) - Ready-to-use tools and guides to accelerate development
+- [Customer Stories](https://aws.amazon.com/startups/learn/featured-customers) - Startup success stories from AWS customers
+- [Business Guidance](https://aws.amazon.com/startups/learn/business-guidance) - Expert strategies to propel your startup forward
 
 ---
 

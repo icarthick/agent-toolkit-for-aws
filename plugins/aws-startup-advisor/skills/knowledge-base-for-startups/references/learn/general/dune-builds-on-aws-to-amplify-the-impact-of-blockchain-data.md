@@ -41,7 +41,7 @@ By building on AWS, Dune gets support from the AWS Startups team for everything 
 
 Dune is all about the data, including when it comes to their cloud costs: "The biggest thing for us is understanding where we spend money and how much value that adds for our customers," says Mats.
 
-To reduce cloud costs and make the most of their spending, Dune worked with their [account team](/startups/learn/meet-your-aws-account-team) to choose options that made the most financial sense for their technical needs. These include [AWS Graviton](https://aws.amazon.com/ec2/graviton/) processors and [Karpenter](https://karpenter.sh/), an open-source Kubernetes cluster autoscaler.
+To reduce cloud costs and make the most of their spending, Dune worked with their [account team](https://aws.amazon.com/startups/learn/meet-your-aws-account-team) to choose options that made the most financial sense for their technical needs. These include [AWS Graviton](https://aws.amazon.com/ec2/graviton/) processors and [Karpenter](https://karpenter.sh/), an open-source Kubernetes cluster autoscaler.
 
 Additionally, Dune was able to save 26% on their [Amazon EC2 Reserved Instances](https://aws.amazon.com/ec2/pricing/reserved-instances/) (when compared to on-demand usage). They accomplished this by automating the purchasing of these instances with [Zesty](https://aws.amazon.com/marketplace/seller-profile?id=87c6edf2-bb6d-404e-9fa5-38143934f082) and by using [Savings Plans](https://aws.amazon.com/savingsplans/), which is a flexible pricing model for AWS compute usage. Mats also notes that, "[Spot Instances](https://aws.amazon.com/ec2/spot/) have also been a big part of our strategy to reduce cloud costs because they help with our high Kubernetes use."
 
